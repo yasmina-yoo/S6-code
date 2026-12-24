@@ -9,9 +9,8 @@ $articles = $stmt->fetchAll();
 
 // 2. Récupération de la liste des catégories pour la navigation
 $stmtCategories = $pdo->query("SELECT * FROM categories ORDER BY libelle ASC");
-
 $categories = $stmtCategories->fetchAll();
 
 // 3. Délégation de l'affichage à la vue
 require 'index-template.php';
-?> 
+?>
