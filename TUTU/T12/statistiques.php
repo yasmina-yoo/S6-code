@@ -8,7 +8,7 @@ $articles = [
 $totalVues = 0;
 
 foreach ($articles as $article) {
-    $totalVues = $article['vues'];
+    $totalVues += $article['vues'];
 }
 ?>
 
