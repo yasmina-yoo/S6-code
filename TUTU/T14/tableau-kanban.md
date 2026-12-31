@@ -13,6 +13,7 @@ pour connecter le blog personnel à une base de données MySQL.
 | Tâche 4 : Test dans le navigateur (`index.php`) | | |
 ## 2. Exemple de mise à jour pendant le Sprint
 
+
 | À faire | En cours | Terminé |
 |---|---|---|
 | Tâche 3 : Requête SELECT (`index.php`) | Tâche 2 : Connexion PDO (`src/db.php`) | Tâche 1 : Création de la table `articles` |

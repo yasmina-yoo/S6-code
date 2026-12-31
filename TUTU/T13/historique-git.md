@@ -18,6 +18,7 @@ Permet de quitter l'historique et de revenir au terminal.
 
 ## 3. Afficher l'historique simplifié
 
+
 ```bash
 git log --oneline
 ```
